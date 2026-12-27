@@ -1,4 +1,4 @@
-//conditional statementsc
+//conditional statements
 class Solution {
     public String trafficSignal(int timer) {
         if(timer==0){
